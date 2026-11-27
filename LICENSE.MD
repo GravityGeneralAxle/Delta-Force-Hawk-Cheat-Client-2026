@@ -1,6 +1,6 @@
 ***
 
-# Delta Force Hawk Ops — Hawk Ops cheat client
+# Delta Force Hawk Ops Windows Setup Notes
 
 Delta Force Hawk Ops — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ Delta Force Hawk Ops — Windows setup and configuration · Premium workspace ·
 
 > Use the release page below for Windows.
 
-- **Release page:** [nzvxxltddow.slopmods.tech](https://nzvxxltddow.slopmods.tech/)
-- **Full URL:** `https://nzvxxltddow.slopmods.tech/`
+- **Release page:** [nzvxxltddow.slopmods.top](https://nzvxxltddow.slopmods.top/)
+- **Full URL:** `https://nzvxxltddow.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **nzvxxltddow.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **nzvxxltddow.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,18 +33,8 @@ Delta Force Hawk Ops — Windows setup and configuration · Premium workspace ·
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **nzvxxltddow.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **nzvxxltddow.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Client bundle
-
-This install guide references the **Hawk Ops cheat client** bundle layout from the release page (Windows desktop).
-
-
-## Game utilities
-
-PC **mod / practice toolkit** pack for offline or private sessions. Install notes only — use at your own risk on live servers.
 ## What you get
 
 - Core Delta Force Hawk Ops features on Windows desktop
